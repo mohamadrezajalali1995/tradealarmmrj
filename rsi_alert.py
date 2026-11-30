@@ -3,8 +3,8 @@
 RSI zone-entry alert bot -> Telegram.
 
 Alerts (once per closed candle) when RSI(14) on the 15m timeframe
-  - crosses ABOVE 60  (enters the upper zone), or
-  - crosses BELOW 40  (enters the lower zone).
+  - crosses ABOVE 67  (enters the upper zone), or
+  - crosses BELOW 33  (enters the lower zone).
 
 Only closed candles are used, so alerts never fire on an unfinished candle.
 No third-party packages needed (standard library only).
@@ -32,8 +32,8 @@ SYMBOLS = [
 ]
 TIMEFRAME_MIN = 15       # 15-minute candles
 RSI_LEN = 14             # TradingView default
-UPPER = 60
-LOWER = 40
+UPPER = 67
+LOWER = 33
 CANDLES = 300            # history used to warm up RSI
 LOOKBACK_CLOSED = 3      # re-check the last N closed candles (covers delayed runs)
 STATE_FILE = "state.json"
